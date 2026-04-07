@@ -37,6 +37,9 @@ Para verificar:
 func --version
 ```
 
+- Git (opcional, para clonar o codigo do GitHub).
+	- Download: https://git-scm.com/downloads
+
 ## Como rodar
 
 1. Instale as dependências Python:
